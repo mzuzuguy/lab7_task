@@ -1,33 +1,36 @@
+#include "RectangleClass.hpp"
 #include <iostream>
-
 using namespace std;
 
-class Rectangle {
-    private:
-        float length;
-        float width;
+int main()
+{
+    Rectangle rect1;
+    float l, w; 
 
-    public:
+    cout << "What is the length of the rectangle: " << endl;
+    cin >> l;
+    rect1.setLength(l);
 
-    //default constructor 
-    Rectangle() {
-        length = 0.0;
-        width = 0.0;
-    }
+    cout << "What is the width of the rectangle: " << endl;
+    cin >> w;
+    rect1.setWidth(w);
 
-    //destructor (does nothing)
-    ~Rectangle();
+    cout << "The area of the rectangle is: " << rect1.getArea(l, w) << endl;
 
-    //accessor functions for assigning values  (setters)
-    void setLength(float len);
-    void setWidth(float wid);
+    cout << "" << endl; //creating a space between the two rectangles
 
-    //accessor functions for retrieving values (getters)
-    float getLength();
-    float getWidth();
+    Rectangle rect2;
+    int p, m;
 
-    //Member function to calculate  and return the area
-    float calculateArea() const;
+    cout << "What is the length of the rectangle: " << endl;
+    cin >> p;
+    rect2.setLength(p);
 
-    
-};
+    cout << "What is the width of the rectangle: " << endl;
+    cin >> m;
+    rect2.setWidth(m);
+
+    cout << "The area of the rectangle is: " << rect2.getArea(p, m) << endl;
+
+    return 0;
+}
