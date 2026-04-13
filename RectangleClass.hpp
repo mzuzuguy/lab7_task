@@ -14,6 +14,10 @@ class Rectangle {
         Rectangle(int length, int width);
 
 
+        //destructor 
+        ~Rectangle();
+
+
     // setting the values of length and width 
         void setLength(float l) {
             length = l;
